@@ -1,0 +1,50 @@
+; Gemini-chan (Gemini 娘 · 四角星猫耳) - 64x64 Animated Pixel Cursor Set for Windows
+; Right-click -> Install (安装)
+[Version]
+signature="$CHICAGO$"
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavailiable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+[Scheme.Cur]
+01_normal.ani
+02_link.ani
+03_busy.ani
+04_working.ani
+05_help.ani
+06_unavailable.ani
+07_text.ani
+08_precision.ani
+09_handwriting.ani
+10_move.ani
+11_resize_v.ani
+12_resize_h.ani
+13_resize_d1.ani
+14_resize_d2.ani
+15_alternate.ani
+16_location.ani
+17_person.ani
+18_grab.ani
+[Strings]
+CUR_DIR      = "Cursors\GeminiChan_Pixel_64"
+SCHEME_NAME  = "Gemini-chan (64x64 Pixel)"
+pointer      = "01_normal.ani"
+help         = "05_help.ani"
+work         = "04_working.ani"
+busy         = "03_busy.ani"
+cross        = "08_precision.ani"
+text         = "07_text.ani"
+hand         = "09_handwriting.ani"
+unavailiable = "06_unavailable.ani"
+vert         = "11_resize_v.ani"
+horz         = "12_resize_h.ani"
+dgn1         = "13_resize_d1.ani"
+dgn2         = "14_resize_d2.ani"
+move         = "10_move.ani"
+alternate    = "15_alternate.ani"
+link         = "02_link.ani"
+pin          = "16_location.ani"
+person       = "17_person.ani"
